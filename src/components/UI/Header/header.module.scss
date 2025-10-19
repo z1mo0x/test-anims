@@ -1,0 +1,17 @@
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+@for $i from 1 through 5 {
+    .nav__item:nth-child(#{$i}) {
+        color: rgb(255, 100, $i *75);
+    }
+}
+
+.nav__item.active {
+    background: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
